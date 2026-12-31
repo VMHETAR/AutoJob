@@ -1,0 +1,30 @@
+# Environment variables
+.env
+.env.*
+
+# Allow example configuration
+!.env.example
+
+# Google service account credentials
+credentials/
+
+# OAuth tokens
+token.json
+*.token
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Logs
+logs/
+*.log
+
+# Local databases
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
